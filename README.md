@@ -73,7 +73,7 @@ Portable C11 packet and service architecture for embedded systems, built with st
       />
     </td>
     <td valign="middle">
-      Head of Electronics in <b>Solaris</b>, a university rocketry project.<br><br>
+      Head of Avionics at <b>Solaris</b>, a university rocketry project.<br><br>
       I am responsible for <b>defining and maintaining the electronics subsystem</b>,
       coordinating hardware and firmware development while contributing directly to
       <b>embedded C, avionics software architecture, sensor integration, and HW–SW validation</b>.
