@@ -73,4 +73,4 @@ What I enjoy most is understanding what's going on between the code I write and 
 
 ## 📫 Contact
 
-[Website](https://oscarbarja.pages.dev/) | [LinkedIn](https://www.linkedin.com/in/óscar-barja-lorenzo) | [Email](mailto:barjalorenzooscar@gmail.com)
+[Portfolio](https://oscarbarja.pages.dev/r/github) | [LinkedIn](https://www.linkedin.com/in/óscar-barja-lorenzo) | [Email](mailto:barjalorenzooscar@gmail.com)
